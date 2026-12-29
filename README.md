@@ -14,9 +14,8 @@
 
 - 📫 How to reach me **emer130905@gmail.com**
 
-- ⚡ Fun fact **I love pokémon!**
-
-- 📄 Know about my experiences **[https://drive.google.com/file/d/1tEp5iOK2WZ91oOvj2gEw1x1ZQ2n9ggDB/view?usp=sharing](https://drive.google.com/file/d/1tEp5iOK2WZ91oOvj2gEw1x1ZQ2n9ggDB/view?usp=sharing)**
+- ⚡ Fun fact **I love geopolitics and i work in nursing!**
+<!-- - 📄 Know about my experiences **.** -->
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
