@@ -2,9 +2,9 @@
 
 ### A budding Python developer
 
-- 🔭 I'm currently working on **a ERP for brazilians MEI!**
+- 🔭 I'm currently working on **ML systems!**
 
-- 🌱 I'm currently learning **OOP in python!**
+- 🌱 I'm currently learning **Neural Networks!**
 
 - 👯 I'm looking to collaborate on **back-end projects!**
 
